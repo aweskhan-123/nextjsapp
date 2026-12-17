@@ -23,7 +23,7 @@ pipeline {
         }
         stage('deploy') {
             steps {
-                bat 'npx vercel --prod --yes --token $VARCEL_TOKEN'
+                bat 'npx vercel --prod --yes --token %VARCEL_TOKEN%'
             }
         }
         
